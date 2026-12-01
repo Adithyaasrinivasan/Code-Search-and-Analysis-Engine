@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.codesearch/
+.venv/
+venv/
+*.dot
