@@ -1,6 +1,6 @@
 # Code Search & Analysis Engine
 
-A dependency-free static analysis CLI for Python and Java repositories. Implemented in Python using the standard library, with a custom inverted index, trie, polynomial rolling hash, and dependency graph algorithms.
+A static code analysis and search engine for Python and Java repositories, indexing functions and classes for fast symbol search, reference tracing, duplicate-code detection, complexity analysis, dependency visualization and unused function detection.
 
 ## Quick start
 
